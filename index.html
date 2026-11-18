@@ -764,8 +764,10 @@
     background: #fff; color: #0E1420; padding: .85rem 1.25rem; border-radius: 999px;
     font-weight: 700; font-size: .95rem; letter-spacing: .01em;
     box-shadow: 0 10px 34px rgba(0,0,0,.45); text-decoration: none;
-    transition: transform .2s ease, box-shadow .2s ease;
+    opacity: 0; pointer-events: none;
+    transition: opacity .3s ease, transform .2s ease, box-shadow .2s ease;
   }
+  .wa-float.is-visible { opacity: 1; pointer-events: auto; }
   .wa-float:hover { transform: translateY(-3px) scale(1.03); box-shadow: 0 14px 40px rgba(0,0,0,.55); }
   .wa-float svg { width: 22px; height: 22px; flex: 0 0 auto; }
   .wa-float::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; animation: waPulse 2.6s ease-out infinite; }
@@ -825,8 +827,8 @@
           <h1 class="reveal" id="heroTitle">Movemos la importación y el comercio exterior de tu empresa.</h1>
           <p class="lead reveal">Un grupo argentino que integra importación y exportación, maquinaria y tecnología bajo un mismo estándar de ejecución. Del origen a tu depósito, sin fricción.</p>
           <div class="cta-row reveal">
-            <a href="https://wa.me/5491130133141?text=Hola%20Advance%20Group%2C%20quiero%20cotizar%20una%20importaci%C3%B3n" target="_blank" rel="noopener" class="btn btn-primary">
-              Hablemos
+            <a href="#cotizar" class="btn btn-primary">
+              Cotizá tu importación
               <svg class="plane-i" viewBox="0 0 64 64" width="19" height="19" fill="currentColor" aria-hidden="true"><g transform="rotate(-45 32 32)"><path d="M8,32 C8,29.5 10,28.6 13,28.4 L46,29.6 C54,29.9 60,31 60,32 C60,33 54,34.1 46,34.4 L13,35.6 C10,35.4 8,34.5 8,32 Z"/><path d="M40,30.2 L20,12 L24.5,12 L46,29.2 Z"/><path d="M40,33.8 L20,52 L24.5,52 L46,34.8 Z"/><path d="M15,30.4 L7,21 L10,21 L20,29.6 Z"/><path d="M15,33.6 L7,43 L10,43 L20,34.4 Z"/><ellipse cx="34" cy="22" rx="3.2" ry="1.7"/><ellipse cx="34" cy="42" rx="3.2" ry="1.7"/></g></svg>
             </a>
             <a href="#unidades" class="btn btn-ghost">Ver unidades</a>
@@ -871,60 +873,12 @@
     </div>
   </section>
 
-  <!-- STATEMENT -->
-  <section>
-    <div class="wrap statement reveal">
-      <p>No somos un proveedor más. Somos el equipo que <span class="q">asume la operación completa</span> para que vos te dediques a tu negocio.</p>
-      <div class="cta-row" style="margin-top:2.2rem">
-        <a href="https://wa.me/5491130133141?text=Hola%20Advance%20Group%2C%20quiero%20cotizar%20una%20importaci%C3%B3n" target="_blank" rel="noopener" class="btn btn-primary">Cotizá ahora <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a href="#proceso" class="btn btn-ghost">Cómo trabajamos</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- UNIDADES -->
-  <section id="unidades">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <span class="idx">01 — EL GRUPO</span>
-          <h2>Tres unidades, un mismo estándar</h2>
-        </div>
-        <p class="sec-sub">Cada unidad resuelve una parte del negocio. Juntas, cubren la operación de punta a punta.</p>
-      </div>
-
-      <div class="units reveal">
-        <article class="unit">
-          <span class="code">CX / COMEX</span>
-          <h3>Comercio Exterior</h3>
-          <p>Importación y exportación con asesoría y gestión integral. Buscamos proveedores, resolvemos la aduana y coordinamos la logística. Vos definís, nosotros lo movemos.</p>
-          <div class="tags"><span class="tag">Importación</span><span class="tag">Exportación</span><span class="tag">Aduana</span></div>
-        </article>
-        <article class="unit">
-          <span class="code">MX / MAQUINARIA</span>
-          <h3>Maquinaria Xpress</h3>
-          <p>Importación de maquinaria industrial a pedido para talleres: pegadoras de canto, cepilladoras, guillotinas y sistemas de aspiración. Legal, segura y personalizada.</p>
-          <div class="tags"><span class="tag">Industrial</span><span class="tag">A pedido</span><span class="tag">Talleres</span></div>
-        </article>
-        <article class="unit">
-          <span class="code">AF / FITNESS</span>
-          <h3>Advance Fitness</h3>
-          <p>Importación de equipamiento de gimnasio: máquinas de musculación, cardio y accesorios para armar o renovar tu gimnasio.</p>
-          <div class="tags"><span class="tag">Gimnasio</span><span class="tag">Equipamiento</span><span class="tag">Importación</span></div>
-        </article>
-      </div>
-      <div class="reveal" style="margin-top:2.6rem; display:flex; justify-content:center">
-        <a href="https://wa.me/5491130133141?text=Hola%20Advance%20Group%2C%20quiero%20cotizar%20una%20importaci%C3%B3n" target="_blank" rel="noopener" class="btn btn-primary">Hablemos de tu operación <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-    </div>
-  </section>
-
   <!-- SECTORES -->
   <section id="sectores">
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <span class="idx">02 — SECTORES</span>
+          <span class="idx">01 — SECTORES</span>
           <h2>Para el rubro que sea</h2>
         </div>
         <p class="sec-sub">Importamos y exportamos para empresas de industrias muy distintas.</p>
@@ -958,6 +912,78 @@
     </div>
   </section>
 
+  <!-- FORMULARIO -->
+  <section id="cotizar">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <h2>Pedí tu cotización</h2>
+        </div>
+        <p class="sec-sub">Contanos qué necesitás y te respondemos por WhatsApp con un costo estimado.</p>
+      </div>
+
+      <form class="quote-form reveal" id="quoteForm" name="cotizacion" method="POST"
+            data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="cotizacion">
+        <p class="qf-hp" hidden aria-hidden="true">
+          <label>No completar este campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+        </p>
+        <div class="qf-grid">
+          <div class="qf-field">
+            <label for="qf-nombre">Nombre</label>
+            <input id="qf-nombre" name="nombre" type="text" placeholder="Tu nombre" autocomplete="name" required>
+          </div>
+          <div class="qf-field">
+            <label for="qf-empresa">Empresa</label>
+            <input id="qf-empresa" name="empresa" type="text" placeholder="Nombre de tu empresa" autocomplete="organization">
+          </div>
+          <div class="qf-field full">
+            <label for="qf-email">Email <span style="opacity:.6;font-weight:400">— por si se corta el WhatsApp</span></label>
+            <input id="qf-email" name="email" type="email" placeholder="tunombre@empresa.com" autocomplete="email" inputmode="email">
+          </div>
+          <div class="qf-field full">
+            <label for="qf-producto">¿Qué querés importar?</label>
+            <input id="qf-producto" name="producto" type="text" placeholder="Ej: maquinaria de carpintería, repuestos, insumos…" required>
+          </div>
+          <div class="qf-field">
+            <label for="qf-origen">Origen</label>
+            <select id="qf-origen" name="origen">
+              <option value="">Seleccionar…</option>
+              <option>China</option>
+              <option>Estados Unidos</option>
+              <option>Europa</option>
+              <option>Brasil</option>
+              <option>Otro / no sé</option>
+            </select>
+          </div>
+          <div class="qf-field">
+            <label for="qf-volumen">Volumen aproximado</label>
+            <input id="qf-volumen" name="volumen" type="text" placeholder="Ej: 1 contenedor, 500 kg, no sé">
+          </div>
+          <div class="qf-field full">
+            <label for="qf-detalle">Detalle (opcional)</label>
+            <textarea id="qf-detalle" name="detalle" placeholder="Contanos un poco más sobre tu operación…"></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary qf-submit">
+          Enviar por WhatsApp
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.5A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6a9 9 0 0 1-3.4-3c-.3-.4-.8-1.1-.8-2s.5-1.4.7-1.6c.2-.2.4-.3.6-.3h.4c.2 0 .3 0 .5.4l.6 1.5c.1.1.1.3 0 .4l-.3.5-.3.3c-.1.1-.2.3-.1.5.2.4.7 1.1 1.3 1.6.8.7 1.4.9 1.7 1 .2.1.4.1.5-.1l.6-.7c.2-.2.3-.2.5-.1l1.5.7c.2.1.4.2.4.3.1.1.1.5 0 .9Z"/></svg>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- STATEMENT -->
+  <section>
+    <div class="wrap statement reveal">
+      <p>No somos un proveedor más. Somos el equipo que <span class="q">asume la operación completa</span> para que vos te dediques a tu negocio.</p>
+      <div class="cta-row" style="margin-top:2.2rem">
+        <a href="https://wa.me/5491130133141?text=Hola%20Advance%20Group%2C%20quiero%20cotizar%20una%20importaci%C3%B3n" target="_blank" rel="noopener" class="btn btn-primary">Cotizá ahora <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#proceso" class="btn btn-ghost">Cómo trabajamos</a>
+      </div>
+    </div>
+  </section>
+
   <!-- BAND A: aéreo + terrestre -->
   <section class="band b-a" aria-label="Del origen a tu depósito">
     <div class="wrap band-inner reveal">
@@ -965,6 +991,41 @@
       <p class="band-quote">Del origen a tu depósito, <span class="q">sin fricción.</span></p>
       <div class="cta-row" style="margin-top:.6rem">
         <a href="https://wa.me/5491130133141?text=Hola%20Advance%20Group%2C%20quiero%20cotizar%20una%20importaci%C3%B3n" target="_blank" rel="noopener" class="btn btn-primary">Cotizá tu importación <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORÍGENES -->
+  <section id="origenes">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="idx">02 — ORÍGENES</span>
+          <h2>De dónde traemos</h2>
+        </div>
+        <p class="sec-sub">Gestionamos proveedores en los principales orígenes del mundo.</p>
+      </div>
+      <div class="origins reveal">
+        <div class="origin"><span class="code">CN · ASIA</span><h3>China</h3><p>Electrónica, maquinaria e insumos industriales.</p></div>
+        <div class="origin"><span class="code">US · NORTEAMÉRICA</span><h3>Estados Unidos</h3><p>Tecnología, repuestos y equipamiento.</p></div>
+        <div class="origin"><span class="code">EU · EUROPA</span><h3>Europa</h3><p>Maquinaria de precisión y bienes de capital.</p></div>
+        <div class="origin"><span class="code">BR · MERCOSUR</span><h3>Brasil</h3><p>Cercanía regional y plazos cortos.</p></div>
+      </div>
+      <div class="route-band reveal">
+        <div class="rb-line"></div>
+        <span class="rb-dest mono">◦ Argentina · tu depósito</span>
+        <div class="rb-plane"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND B: cobertura -->
+  <section class="band b-b" aria-label="Cobertura LATAM">
+    <div class="wrap band-inner reveal">
+      <span class="mono eyebrow-b">Cobertura · LATAM</span>
+      <p class="band-quote">Miles de posiciones arancelarias, <span class="q">una sola gestión.</span></p>
+      <div class="cta-row" style="margin-top:.6rem">
+        <a href="https://wa.me/5491130133141?text=Hola%20Advance%20Group%2C%20quiero%20cotizar%20una%20importaci%C3%B3n" target="_blank" rel="noopener" class="btn btn-primary">Pedí tu cotización <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
   </section>
@@ -1009,46 +1070,11 @@
     </div>
   </section>
 
-  <!-- BAND B: cobertura -->
-  <section class="band b-b" aria-label="Cobertura LATAM">
-    <div class="wrap band-inner reveal">
-      <span class="mono eyebrow-b">Cobertura · LATAM</span>
-      <p class="band-quote">Miles de posiciones arancelarias, <span class="q">una sola gestión.</span></p>
-      <div class="cta-row" style="margin-top:.6rem">
-        <a href="https://wa.me/5491130133141?text=Hola%20Advance%20Group%2C%20quiero%20cotizar%20una%20importaci%C3%B3n" target="_blank" rel="noopener" class="btn btn-primary">Pedí tu cotización <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ORÍGENES -->
-  <section id="origenes">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <span class="idx">04 — ORÍGENES</span>
-          <h2>De dónde traemos</h2>
-        </div>
-        <p class="sec-sub">Gestionamos proveedores en los principales orígenes del mundo.</p>
-      </div>
-      <div class="origins reveal">
-        <div class="origin"><span class="code">CN · ASIA</span><h3>China</h3><p>Electrónica, maquinaria e insumos industriales.</p></div>
-        <div class="origin"><span class="code">US · NORTEAMÉRICA</span><h3>Estados Unidos</h3><p>Tecnología, repuestos y equipamiento.</p></div>
-        <div class="origin"><span class="code">EU · EUROPA</span><h3>Europa</h3><p>Maquinaria de precisión y bienes de capital.</p></div>
-        <div class="origin"><span class="code">BR · MERCOSUR</span><h3>Brasil</h3><p>Cercanía regional y plazos cortos.</p></div>
-      </div>
-      <div class="route-band reveal">
-        <div class="rb-line"></div>
-        <span class="rb-dest mono">◦ Argentina · tu depósito</span>
-        <div class="rb-plane"></div>
-      </div>
-    </div>
-  </section>
-
   <!-- NOSOTROS / WHY -->
   <section id="nosotros" class="why">
     <div class="wrap why-grid">
       <div class="reveal">
-        <span class="idx mono" style="color:var(--accent)">05 — POR QUÉ ADVANCE</span>
+        <span class="idx mono" style="color:var(--accent)">04 — POR QUÉ ADVANCE</span>
         <h2 style="margin-top:.6rem">La operación completa, en un solo interlocutor</h2>
         <ul>
           <li>
@@ -1084,7 +1110,7 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <span class="idx">06 — CONFIANZA</span>
+          <span class="idx">05 — CONFIANZA</span>
           <h2>Nos eligen para operar</h2>
         </div>
         <p class="sec-sub">Reseñas reales de nuestros clientes en Google.</p>
@@ -1134,6 +1160,104 @@
     </div>
   </section>
 
+  <!-- UNIDADES -->
+  <section id="unidades">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="idx">06 — EL GRUPO</span>
+          <h2>Tres unidades, un mismo estándar</h2>
+        </div>
+        <p class="sec-sub">Cada unidad resuelve una parte del negocio. Juntas, cubren la operación de punta a punta.</p>
+      </div>
+
+      <div class="units reveal">
+        <article class="unit">
+          <span class="code">CX / COMEX</span>
+          <h3>Comercio Exterior</h3>
+          <p>Importación y exportación con asesoría y gestión integral. Buscamos proveedores, resolvemos la aduana y coordinamos la logística. Vos definís, nosotros lo movemos.</p>
+          <div class="tags"><span class="tag">Importación</span><span class="tag">Exportación</span><span class="tag">Aduana</span></div>
+        </article>
+        <article class="unit">
+          <span class="code">MX / MAQUINARIA</span>
+          <h3>Maquinaria Xpress</h3>
+          <p>Importación de maquinaria industrial a pedido para talleres: pegadoras de canto, cepilladoras, guillotinas y sistemas de aspiración. Legal, segura y personalizada.</p>
+          <div class="tags"><span class="tag">Industrial</span><span class="tag">A pedido</span><span class="tag">Talleres</span></div>
+        </article>
+        <article class="unit">
+          <span class="code">AF / FITNESS</span>
+          <h3>Advance Fitness</h3>
+          <p>Importación de equipamiento de gimnasio: máquinas de musculación, cardio y accesorios para armar o renovar tu gimnasio.</p>
+          <div class="tags"><span class="tag">Gimnasio</span><span class="tag">Equipamiento</span><span class="tag">Importación</span></div>
+        </article>
+      </div>
+      <div class="reveal" style="margin-top:2.6rem; display:flex; justify-content:center">
+        <a href="https://wa.me/5491130133141?text=Hola%20Advance%20Group%2C%20quiero%20cotizar%20una%20importaci%C3%B3n" target="_blank" rel="noopener" class="btn btn-primary">Hablemos de tu operación <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULARIO 2 -->
+  <section id="cotizar-2">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <h2>Pedí tu cotización</h2>
+        </div>
+        <p class="sec-sub">Contanos qué necesitás y te respondemos por WhatsApp con un costo estimado.</p>
+      </div>
+
+      <form class="quote-form reveal" id="quoteForm2" name="cotizacion" method="POST"
+            data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="cotizacion">
+        <p class="qf-hp" hidden aria-hidden="true">
+          <label>No completar este campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+        </p>
+        <div class="qf-grid">
+          <div class="qf-field">
+            <label for="qf2-nombre">Nombre</label>
+            <input id="qf2-nombre" name="nombre" type="text" placeholder="Tu nombre" autocomplete="name" required>
+          </div>
+          <div class="qf-field">
+            <label for="qf2-empresa">Empresa</label>
+            <input id="qf2-empresa" name="empresa" type="text" placeholder="Nombre de tu empresa" autocomplete="organization">
+          </div>
+          <div class="qf-field full">
+            <label for="qf2-email">Email <span style="opacity:.6;font-weight:400">— por si se corta el WhatsApp</span></label>
+            <input id="qf2-email" name="email" type="email" placeholder="tunombre@empresa.com" autocomplete="email" inputmode="email">
+          </div>
+          <div class="qf-field full">
+            <label for="qf2-producto">¿Qué querés importar?</label>
+            <input id="qf2-producto" name="producto" type="text" placeholder="Ej: maquinaria de carpintería, repuestos, insumos…" required>
+          </div>
+          <div class="qf-field">
+            <label for="qf2-origen">Origen</label>
+            <select id="qf2-origen" name="origen">
+              <option value="">Seleccionar…</option>
+              <option>China</option>
+              <option>Estados Unidos</option>
+              <option>Europa</option>
+              <option>Brasil</option>
+              <option>Otro / no sé</option>
+            </select>
+          </div>
+          <div class="qf-field">
+            <label for="qf2-volumen">Volumen aproximado</label>
+            <input id="qf2-volumen" name="volumen" type="text" placeholder="Ej: 1 contenedor, 500 kg, no sé">
+          </div>
+          <div class="qf-field full">
+            <label for="qf2-detalle">Detalle (opcional)</label>
+            <textarea id="qf2-detalle" name="detalle" placeholder="Contanos un poco más sobre tu operación…"></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary qf-submit">
+          Enviar por WhatsApp
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.5A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6a9 9 0 0 1-3.4-3c-.3-.4-.8-1.1-.8-2s.5-1.4.7-1.6c.2-.2.4-.3.6-.3h.4c.2 0 .3 0 .5.4l.6 1.5c.1.1.1.3 0 .4l-.3.5-.3.3c-.1.1-.2.3-.1.5.2.4.7 1.1 1.3 1.6.8.7 1.4.9 1.7 1 .2.1.4.1.5-.1l.6-.7c.2-.2.3-.2.5-.1l1.5.7c.2.1.4.2.4.3.1.1.1.5 0 .9Z"/></svg>
+        </button>
+      </form>
+    </div>
+  </section>
+
   <!-- FAQ -->
   <section id="faq">
     <div class="wrap">
@@ -1171,68 +1295,6 @@
           <div class="ans">Sí. Hacemos la gestión aduanera integral de principio a fin: clasificación, documentación, permisos y nacionalización. Vos recibís la mercadería lista para operar.</div>
         </details>
       </div>
-    </div>
-  </section>
-
-  <!-- FORMULARIO -->
-  <section id="cotizar">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <span class="idx">08 — COTIZÁ</span>
-          <h2>Pedí tu cotización</h2>
-        </div>
-        <p class="sec-sub">Contanos qué necesitás y te respondemos por WhatsApp con un costo estimado.</p>
-      </div>
-
-      <form class="quote-form reveal" id="quoteForm" name="cotizacion" method="POST"
-            data-netlify="true" netlify-honeypot="bot-field" novalidate>
-        <input type="hidden" name="form-name" value="cotizacion">
-        <p class="qf-hp" hidden aria-hidden="true">
-          <label>No completar este campo: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
-        </p>
-        <div class="qf-grid">
-          <div class="qf-field">
-            <label for="qf-nombre">Nombre</label>
-            <input id="qf-nombre" name="nombre" type="text" placeholder="Tu nombre" autocomplete="name">
-          </div>
-          <div class="qf-field">
-            <label for="qf-empresa">Empresa</label>
-            <input id="qf-empresa" name="empresa" type="text" placeholder="Nombre de tu empresa" autocomplete="organization">
-          </div>
-          <div class="qf-field full">
-            <label for="qf-email">Email <span style="opacity:.6;font-weight:400">— por si se corta el WhatsApp</span></label>
-            <input id="qf-email" name="email" type="email" placeholder="tunombre@empresa.com" autocomplete="email" inputmode="email">
-          </div>
-          <div class="qf-field full">
-            <label for="qf-producto">¿Qué querés importar?</label>
-            <input id="qf-producto" name="producto" type="text" placeholder="Ej: maquinaria de carpintería, repuestos, insumos…">
-          </div>
-          <div class="qf-field">
-            <label for="qf-origen">Origen</label>
-            <select id="qf-origen" name="origen">
-              <option value="">Seleccionar…</option>
-              <option>China</option>
-              <option>Estados Unidos</option>
-              <option>Europa</option>
-              <option>Brasil</option>
-              <option>Otro / no sé</option>
-            </select>
-          </div>
-          <div class="qf-field">
-            <label for="qf-volumen">Volumen aproximado</label>
-            <input id="qf-volumen" name="volumen" type="text" placeholder="Ej: 1 contenedor, 500 kg, no sé">
-          </div>
-          <div class="qf-field full">
-            <label for="qf-detalle">Detalle (opcional)</label>
-            <textarea id="qf-detalle" name="detalle" placeholder="Contanos un poco más sobre tu operación…"></textarea>
-          </div>
-        </div>
-        <button type="submit" class="btn btn-primary qf-submit">
-          Enviar por WhatsApp
-          <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.5A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6a9 9 0 0 1-3.4-3c-.3-.4-.8-1.1-.8-2s.5-1.4.7-1.6c.2-.2.4-.3.6-.3h.4c.2 0 .3 0 .5.4l.6 1.5c.1.1.1.3 0 .4l-.3.5-.3.3c-.1.1-.2.3-.1.5.2.4.7 1.1 1.3 1.6.8.7 1.4.9 1.7 1 .2.1.4.1.5-.1l.6-.7c.2-.2.3-.2.5-.1l1.5.7c.2.1.4.2.4.3.1.1.1.5 0 .9Z"/></svg>
-        </button>
-      </form>
     </div>
   </section>
 
@@ -1614,52 +1676,68 @@
     frame();
   })();
 
-  // ---------- Quote form -> WhatsApp ----------
-  const qf = document.getElementById('quoteForm');
-  if (qf) qf.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const d = new FormData(qf);
-    const val = (k) => (d.get(k) || '').toString().trim();
-    let msg = 'Hola Advance Group, quiero cotizar una importación.\n\n';
-    if (val('producto')) msg += 'Producto: ' + val('producto') + '\n';
-    if (val('origen'))   msg += 'Origen: ' + val('origen') + '\n';
-    if (val('volumen'))  msg += 'Volumen: ' + val('volumen') + '\n';
-    if (val('empresa'))  msg += 'Empresa: ' + val('empresa') + '\n';
-    if (val('nombre'))   msg += 'Nombre: ' + val('nombre') + '\n';
-    if (val('email'))    msg += 'Email: ' + val('email') + '\n';
-    if (val('detalle'))  msg += '\n' + val('detalle');
+  // ---------- Quote form -> WhatsApp (ambos formularios) ----------
+  document.querySelectorAll('.quote-form').forEach((qf) => {
+    qf.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const d = new FormData(qf);
+      const val = (k) => (d.get(k) || '').toString().trim();
+      let msg = 'Hola Advance Group, quiero cotizar una importación.\n\n';
+      if (val('producto')) msg += 'Producto: ' + val('producto') + '\n';
+      if (val('origen'))   msg += 'Origen: ' + val('origen') + '\n';
+      if (val('volumen'))  msg += 'Volumen: ' + val('volumen') + '\n';
+      if (val('empresa'))  msg += 'Empresa: ' + val('empresa') + '\n';
+      if (val('nombre'))   msg += 'Nombre: ' + val('nombre') + '\n';
+      if (val('email'))    msg += 'Email: ' + val('email') + '\n';
+      if (val('detalle'))  msg += '\n' + val('detalle');
 
-    // 1) Conversión y 2) apertura de WhatsApp van primero y en forma sincrónica:
-    //    si abrimos la ventana después de un await, el navegador la bloquea como popup.
-    advTrack('generate_lead', { origen: 'formulario', producto: val('producto'), pais_origen: val('origen') });
-    window.open('https://wa.me/5491130133141?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+      // 1) Conversión y 2) apertura de WhatsApp van primero y en forma sincrónica:
+      //    si abrimos la ventana después de un await, el navegador la bloquea como popup.
+      advTrack('generate_lead', { origen: 'formulario', producto: val('producto'), pais_origen: val('origen') });
+      window.open('https://wa.me/5491130133141?text=' + encodeURIComponent(msg), '_blank', 'noopener');
 
-    // 3) El lead queda guardado en Netlify Forms aunque la persona no llegue a enviar
-    //    el WhatsApp. Si esto falla no le avisamos: ya se fue por el canal principal.
-    const body = new URLSearchParams(d);
-    body.append('form-name', 'cotizacion');
-    fetch('/', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: body.toString()
-    }).catch(() => {});
+      // 3) El lead queda guardado en Netlify Forms aunque la persona no llegue a enviar
+      //    el WhatsApp. Si esto falla no le avisamos: ya se fue por el canal principal.
+      const body = new URLSearchParams(d);
+      body.append('form-name', 'cotizacion');
+      fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: body.toString()
+      }).catch(() => {});
 
-    // 4) Y también a ADVAPP, que es donde se trabajan los leads: Netlify Forms
-    //    no deja filtrar, marcar atendidos ni exportar. Va aparte del punto 3 a
-    //    propósito — si uno de los dos falla, el lead igual queda registrado.
-    const q = new URLSearchParams(location.search);
-    fetch('https://advapp-blond.vercel.app/api/leads', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        origen: 'landing', linea: 'group',
-        nombre: val('nombre'), empresa: val('empresa'), email: val('email'), producto: val('producto'),
-        origen_pais: val('origen'), volumen: val('volumen'), detalle: val('detalle'),
-        utm_source: q.get('utm_source'), utm_medium: q.get('utm_medium'),
-        utm_campaign: q.get('utm_campaign'), referrer: document.referrer || null,
-      })
-    }).catch(() => {});
+      // 4) Y también a ADVAPP, que es donde se trabajan los leads: Netlify Forms
+      //    no deja filtrar, marcar atendidos ni exportar. Va aparte del punto 3 a
+      //    propósito — si uno de los dos falla, el lead igual queda registrado.
+      const q = new URLSearchParams(location.search);
+      fetch('https://advapp-blond.vercel.app/api/leads', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          origen: 'landing', linea: 'group',
+          nombre: val('nombre'), empresa: val('empresa'), email: val('email'), producto: val('producto'),
+          origen_pais: val('origen'), volumen: val('volumen'), detalle: val('detalle'),
+          utm_source: q.get('utm_source'), utm_medium: q.get('utm_medium'),
+          utm_campaign: q.get('utm_campaign'), referrer: document.referrer || null,
+        })
+      }).catch(() => {});
+    });
   });
+
+  // ---------- WhatsApp flotante: recién visible después del primer formulario ----------
+  (function waFloatReveal() {
+    const waFloat = document.querySelector('.wa-float');
+    const firstForm = document.getElementById('cotizar');
+    if (!waFloat || !firstForm) return;
+    function check() {
+      if (firstForm.getBoundingClientRect().bottom <= 0) {
+        waFloat.classList.add('is-visible');
+        window.removeEventListener('scroll', check);
+      }
+    }
+    window.addEventListener('scroll', check, { passive: true });
+    check();
+  })();
 
   // ---------- Per-unit CTA (WhatsApp with the unit name) ----------
   document.querySelectorAll('.unit').forEach(u => {
