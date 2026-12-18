@@ -1690,6 +1690,7 @@
       if (val('nombre'))   msg += 'Nombre: ' + val('nombre') + '\n';
       if (val('email'))    msg += 'Email: ' + val('email') + '\n';
       if (val('detalle'))  msg += '\n' + val('detalle');
+      msg += '\n\nMe contacto por la landing.';
 
       // 1) Conversión y 2) apertura de WhatsApp van primero y en forma sincrónica:
       //    si abrimos la ventana después de un await, el navegador la bloquea como popup.
